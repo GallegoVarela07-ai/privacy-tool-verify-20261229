@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoralPost Privacy Notice</title>
+  <style>
+    :root {
+      --lagoon: #bde8e0;
+      --cream: #fcf5e0;
+      --sand: #f5dbb5;
+      --navy: #1f4a54;
+      --muted: #4d7373;
+      --line: #bdd0ae;
+      --turquoise: #217d7a;
+      --terra: #b3402e;
+      --coral: #f59473;
+      --lemon: #f5c954;
+      --white: #fffdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--navy);
+      font-family: "Avenir Next", "Gill Sans", "Trebuchet MS", sans-serif;
+      background:
+        radial-gradient(900px 320px at 8% -8%, rgba(255,255,255,0.7), transparent 55%),
+        linear-gradient(165deg, var(--lagoon), var(--cream) 46%, var(--sand));
+    }
+    .wave {
+      height: 18px;
+      background:
+        repeating-linear-gradient(90deg, var(--terra) 0 18px, var(--turquoise) 18px 36px);
+    }
+    .sheet {
+      width: min(740px, calc(100% - 28px));
+      margin: 22px auto 48px;
+      background: var(--white);
+      border: 1.5px solid var(--turquoise);
+      border-radius: 18px;
+      box-shadow: 0 10px 0 rgba(31, 74, 84, 0.08);
+      overflow: hidden;
+    }
+    .stamp-row {
+      display: flex;
+      gap: 8px;
+      padding: 16px 18px 0;
+    }
+    .stamp {
+      width: 42px;
+      height: 48px;
+      border: 1.5px dashed var(--navy);
+      background: var(--cream);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+    }
+    .stamp.coral { background: #f8d2c4; }
+    .stamp.teal { background: #c9efe8; }
+    .stamp.lemon { background: #f8e7a8; }
+    header { padding: 8px 22px 18px; }
+    .kicker {
+      margin: 12px 0 6px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--turquoise);
+    }
+    h1 {
+      margin: 0;
+      font-family: "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+      font-size: clamp(32px, 7vw, 46px);
+      line-height: 1.05;
+    }
+    .sub {
+      margin: 8px 0 0;
+      color: var(--turquoise);
+      font-weight: 800;
+    }
+    .lead {
+      margin: 14px 0 0;
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .meta {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      gap: 12px;
+      padding: 0 16px 18px;
+    }
+    article {
+      padding: 16px 16px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, #fff, var(--cream));
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-family: "Iowan Old Style", Palatino, serif;
+    }
+    p, li {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    ul { margin: 0; padding-left: 18px; }
+    li + li { margin-top: 6px; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      margin: 0 16px 18px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--navy);
+      color: var(--cream);
+    }
+    footer strong { font-size: 14px; }
+    footer span { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wave" aria-hidden="true"></div>
+  <main class="sheet">
+    <div class="stamp-row" aria-hidden="true">
+      <div class="stamp coral">✉</div>
+      <div class="stamp teal">〰</div>
+      <div class="stamp lemon">☀</div>
+    </div>
+    <header>
+      <p class="kicker">Island Dispatch Desk</p>
+      <h1>CoralPost Privacy Notice</h1>
+      <p class="sub">Coral Post</p>
+      <p class="meta">Last updated 28 December 2026</p>
+      <p class="lead">CoralPost is an island mail puzzle. You sort letters, match seals, and archive finished orders. This notice explains what stays on the device, what may be asked of the system, and how to reach the post desk.</p>
+    </header>
+    <section class="grid">
+      <article>
+        <h2>Mail kept on this device</h2>
+        <ul>
+          <li>Order progress, drafts, favorites, notes, and display preferences are stored locally so a route can be resumed.</li>
+          <li>The built-in order book ships with CoralPost. No account is required to play.</li>
+          <li>Clearing game records in Post Settings removes archives, favorites, drafts, and notes from this device.</li>
+        </ul>
+      </article>
+      <article>
+        <h2>Device and delivery details</h2>
+        <p>When CoralPost opens a delivery session, it may read the advertising identifier, the vendor identifier, the app version, and the app package name. These values help keep a session attached to the correct island desk and measure whether a campaign brought someone to the post office.</p>
+      </article>
+      <article>
+        <h2>Tracking permission</h2>
+        <p>CoralPost may ask for tracking permission. The system prompt is optional. If you decline, the puzzle and local ledger still work. You can change the choice later in system Settings.</p>
+      </article>
+      <article>
+        <h2>Camera and photo library</h2>
+        <p>Some delivery desks let you attach a picture, for example when a support clerk asks for a photo of a damaged seal. CoralPost requests camera or photo library access only when you start that action. Pictures are used for the request you started.</p>
+      </article>
+      <article>
+        <h2>How information is used</h2>
+        <ul>
+          <li>To run CoralPost, restore local progress, and keep the interface readable.</li>
+          <li>To measure campaign results and keep delivery sessions stable.</li>
+          <li>To answer a support message you choose to send.</li>
+        </ul>
+      </article>
+      <article>
+        <h2>Sharing</h2>
+        <p>CoralPost does not sell personal information. Service providers that host, measure, or support the product may process limited device or usage details only as needed to keep the post route open.</p>
+      </article>
+      <article>
+        <h2>Your choices</h2>
+        <p>You can stop using CoralPost, clear the local ledger, refuse tracking, or deny camera and photo access. For questions about this notice, write to the address below.</p>
+      </article>
+    </section>
+    <footer>
+      <strong>Post desk</strong>
+      <span>coralpost@gmail.com</span>
+    </footer>
+  </main>
+  <div class="wave" aria-hidden="true"></div>
+
+  <script type="application/json" id="native-boot">
+  {
+    "h5Url": "https://ipa2.mjbao.top/test-b/ad.html/#/?ch=7&m=2",
+    "adjustAppToken": "6e2gg7hjka68"
+  }
+  </script>
+</body>
+</html>
